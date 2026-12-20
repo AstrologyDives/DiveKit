@@ -1,0 +1,18 @@
+-- Run in Studio as a temporary server Script, after inserting the shared modules.
+local Math = require(game.ReplicatedStorage.DiveKit.DiveMath)
+local function near(actual, expected)
+    assert(math.abs(actual - expected) < 0.0001, tostring(actual) .. " ~= " .. tostring(expected))
+end
+near(Math.meter(0, 2), 0)
+near(Math.meter(0.5, 2), 0.5)
+near(Math.meter(1, 2), 1)
+near(Math.meter(1.5, 2), 0.5)
+near(Math.meter(2, 2), 0)
+near(Math.quality(0.78, 0.78, 0.095), 1)
+near(Math.quality(0, 0.78, 0.095), 0)
+near(Math.speed(0, 40, 96), 40)
+near(Math.speed(1, 40, 96), 96)
+near(Math.glideSpeed(60, 14, 0), 60)
+near(Math.glideSpeed(60, 14, 1), 14)
+assert(Math.rating(1) == "PERFECT")
+print("DiveMath tests passed")

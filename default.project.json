@@ -1,0 +1,29 @@
+{
+  "name": "DiveKit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "DiveKit": {
+        "$className": "Folder",
+        "Config": {
+          "$path": "Config.luau"
+        },
+        "DiveMath": {
+          "$path": "DiveMath.luau"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "DiveDemo": {
+        "$path": "DiveServer.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "DiveDemoClient": {
+          "$path": "DiveClient.client.luau"
+        }
+      }
+    }
+  }
+}
